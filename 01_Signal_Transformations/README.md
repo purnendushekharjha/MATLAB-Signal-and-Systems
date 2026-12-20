@@ -73,11 +73,11 @@ energy = Signal_Transformations(Sig, T_span, shifta, scale_b, ampi_scale)
 
 ### Time shifting, scaling, reversal and amplitude scaling
 
-![Basic transformations](results/time_transformations.png)
+![Basic transformations](time_transformations.png)
 
 ### Combined transformation
 
-![Final signal](results/final_signal.png)
+![Final signal](final_signal.png)
 
 The combined signal `2·x(2t − 1)` is non-zero on `0.5 ≤ t < 1.5` (the signal is compressed by 2, then moved right by `t0/b = 0.5`) and peaks at 4. The reversed signal `2·x(−2t − 1)` is non-zero on `−1.5 < t ≤ −0.5`.
 
@@ -85,7 +85,7 @@ The combined signal `2·x(2t − 1)` is non-zero on `0.5 ≤ t < 1.5` (the signa
 
 Console output from the first version of the program (`results/console_output.png`, text in `results/console_output_original.txt`):
 
-![Console output](results/console_output.png)
+![Console output](console_output.png)
 
 These values were sums of samples, not true integrals. The current version of the code gives (see `results/console_output.txt`):
 
