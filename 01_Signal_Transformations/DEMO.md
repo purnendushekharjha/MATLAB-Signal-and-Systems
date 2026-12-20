@@ -21,19 +21,19 @@ The same code is in `run_demo.m`. Run it with `>> run_demo`.
 
 ## Output: Figure 1 (basic transformations)
 
-![Time shifting, time scaling, time reversal and amplitude scaling](results/time_transformations.png)
+![Time shifting, time scaling, time reversal and amplitude scaling](time_transformations.png)
 
 ## Output: Figure 2 (combined transformation)
 
 `2·x(2t − 1)` in blue and `2·x(−2t − 1)` in magenta, against the original in red.
 
-![Final signal](results/final_signal.png)
+![Final signal](final_signal.png)
 
 ## Output: console
 
-![Console output](results/console_output.png)
+![Console output](console_output.png)
 
-Plain text version: [`results/console_output.txt`](results/console_output.txt).
+Plain text version: [`results/console_output.txt`](console_output.txt).
 
 | Quantity | Original | Transformed | Transformed + reversed |
 |---|---|---|---|
