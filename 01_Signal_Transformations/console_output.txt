@@ -1,0 +1,13 @@
+Output of Signal_Transformations.m (current version), from MATLAB:
+>> x = @(t) 1.*(t>=0 & t<2 ) + (t-1).*(t>=1 &t<2);
+>> Signal_Transformations(x, [-4,4], 1, 2, 2)
+
+Area  : original = 2.4995, transformed = 2.4990, transformed reversed = 2.4990
+Energy: original = 3.3318, transformed = 6.6607, transformed reversed = 6.6607
+Original signal peak:       1.9990 at t = 1.999 s
+Final signal peak:          3.9960 at t = 1.499 s
+Final reversed signal peak: 3.9960 at t = -1.499 s
+
+ans =
+
+    6.6607
